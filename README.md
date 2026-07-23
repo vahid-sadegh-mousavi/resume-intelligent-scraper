@@ -61,16 +61,18 @@
 | 🎯 **فیلترهای پویا** | فیلتر بر اساس استان، جنسیت، سابقه کار |
 
 ---
-
 ## 🏗️ معماری سیستم
 
-(docs/screenshots/architecture.png)
-
+<div align="center">
+  <img src="docs/screenshots/architecture.png" alt="معماری سیستم رزومه‌یاب هوشمند" width="700">
+</div>
 ---
 
 ## 📸 پیش‌نمایش رابط کاربری
 
-![صفحه اصلی برنامه](docs/screenshots/main_window.png)
+<div align="center">
+  <img src="docs/screenshots/Structure.png" alt="ساختار فایل‌ها" width="600">
+</div>
 
 *رابط کاربری با طراحی حرفه‌ای و پشتیبانی از زبان فارسی*
 
@@ -97,7 +99,7 @@
 ## 📂 ساختار فایل‌ها و خروجی‌ها
 
 
-(docs/screenshots/Structure.png)
+![اختار فایل‌ها و خروجی‌ها](docs/screenshots/Structure.png)
 
 
 ### خروجی اکسل شامل:

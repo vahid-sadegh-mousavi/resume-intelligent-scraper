@@ -47,7 +47,9 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ## 🏗️ System Architecture
 
-(docs/screenshots/architecture_en.png)
+<div align="center">
+  <img src="docs/screenshots/architecture_en.png" alt="Intelligent Resume Scraper System Architecture" width="700">
+</div>
 
 ---
 
@@ -80,7 +82,9 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ## 📂 File Structure & Outputs
 
-(docs/screenshots/Structure_en.png)
+<div align="center">
+  <img src="docs/screenshots/Structure_en.png" alt="Intelligent Resume Scraper System Architecture" width="700">
+</div>
 
 ### Excel Output Includes:
 - **Ranking** based on final score
