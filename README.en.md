@@ -1,5 +1,22 @@
 # 🤖 Intelligent Resume Scraper
 
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
+![PyQt5](https://img.shields.io/badge/PyQt5-5.15-green.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![NLP](https://img.shields.io/badge/NLP-Transformers-purple.svg)
+![Persian](https://img.shields.io/badge/زبان-فارسی-red.svg)
+![English](https://img.shields.io/badge/Language-English-US-blue.svg)
+
+</div>
+
+<div align="center">
+  
+[🇮🇷 Persian](README.md) | [🇺🇸 English-US](README.en.md)
+
+</div>
+
 ## 🎯 Problem Solved
 HR departments face an overwhelming volume of resumes. This project is an **AI Agent** for Human Resources that uses **Natural Language Processing (NLP)** and **Transformer models** to completely automate the initial resume screening process.
 

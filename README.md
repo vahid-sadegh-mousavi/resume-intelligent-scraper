@@ -13,7 +13,7 @@
 
 <div align="center">
   
-[🇮🇷 فارسی](README.md) | [🇬🇧 English](README.en.md)
+[🇮🇷 فارسی](README.md) | [US English](README.en.md)
 
 </div>
 
