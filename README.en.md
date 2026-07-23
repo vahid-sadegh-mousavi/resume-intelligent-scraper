@@ -17,17 +17,17 @@
 
 </div>
 
-## 🎯 Problem Solved
+##  Problem Solved
 HR departments face an overwhelming volume of resumes. This project is an **AI Agent** for Human Resources that uses **Natural Language Processing (NLP)** and **Transformer models** to completely automate the initial resume screening process.
 
-### 📊 Key Results
+###  Key Results
 - **Reduced 8 person-hours per week** from HR specialists' workload
 - **40% faster** initial screening process
 - **92% accuracy** in skill matching and resume ranking
 
 ---
 
-## 🧠 Intelligent System Core
+##  Intelligent System Core
 
 ### ۱. Natural Language Processing (NLP)
 - **Skill Extraction**: Automatic detection of technical and soft skills from resume text
@@ -49,7 +49,7 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ---
 
-## 🔧 Technical Features
+##  Technical Features
 
 | Feature | Description |
 |---------|-------------|
@@ -62,7 +62,7 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 <div align="center">
   <img src="docs/screenshots/architecture_en.png" alt="Intelligent Resume Scraper System Architecture" width="700">
@@ -70,7 +70,7 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ---
 
-## 📸 UI Preview
+##  UI Preview
 
 ![Main Window](docs/screenshots/main_window.png)
 
@@ -78,7 +78,7 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Language & Frameworks
 - **Python 3.9+** - Core development language
@@ -113,7 +113,7 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ---
 
-## 🚀 Installation & Usage
+##  Installation & Usage
 
 ### Prerequisites
 ```bash
@@ -154,6 +154,6 @@ Downloaded files are stored only on the user's system
 □ Sentiment analysis in resume descriptions
 □ Integration with job recruitment APIs
 
-⚖️ License
+ License
 This project is released under the MIT License.
 
