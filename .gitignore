@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific
+downloads/
+reports/
+*.json
+*.xlsx
+*.log
+ranking_results*.xlsx
+
+# Sensitive Data
+*.env
+config.py
+secrets.py
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
