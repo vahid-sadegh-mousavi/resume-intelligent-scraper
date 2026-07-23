@@ -70,9 +70,8 @@
 
 ## 📸 پیش‌نمایش رابط کاربری
 
-<div align="center">
-  <img src="docs/screenshots/Structure.png" alt="ساختار فایل‌ها" width="600">
-</div>
+![ رابط کاربری](docs/screenshots/main_window.png)
+
 
 *رابط کاربری با طراحی حرفه‌ای و پشتیبانی از زبان فارسی*
 
@@ -99,7 +98,10 @@
 ## 📂 ساختار فایل‌ها و خروجی‌ها
 
 
-![اختار فایل‌ها و خروجی‌ها](docs/screenshots/Structure.png)
+
+<div align="center">
+  <img src="docs/screenshots/Structure.png" alt="ساختار فایل‌ها" width="600">
+</div>
 
 
 ### خروجی اکسل شامل:
