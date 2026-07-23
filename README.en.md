@@ -47,34 +47,7 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ## 🏗️ System Architecture
 
-
-┌─────────────────────────────────────────────────┐
-│ User Interface (PyQt5) │
-│ ┌─────────────────────────────────────────┐ │
-│ │ Settings │ Filters │ Controls │ │
-│ └─────────────────────────────────────────┘ │
-└─────────────────────┬───────────────────────────┘
-│
-┌─────────────────────▼───────────────────────────┐
-│ AI Agent (Core Logic) │
-│ ┌─────────────────────────────────────────┐ │
-│ │ • Browser Manager (Playwright) │ │
-│ │ • Resume Information Extraction │ │
-│ │ • Smart Filter Application │ │
-│ │ • File Download & Organization │ │
-│ └─────────────────────────────────────────┘ │
-└─────────────────────┬───────────────────────────┘
-│
-┌─────────────────────▼───────────────────────────┐
-│ Ranking Engine │
-│ ┌─────────────────────────────────────────┐ │
-│ │ • PDF Text Extraction (PyPDF2) │ │
-│ │ • TF-IDF Vectorization │ │
-│ │ • Cosine Similarity Calculation │ │
-│ │ • Weighted Scoring │ │
-│ └─────────────────────────────────────────┘ │
-└─────────────────────────────────────────────────┘
-
+(docs/screenshots/architecture_en.png)
 
 ---
 
@@ -107,15 +80,7 @@ Final Score = 0.6 × Similarity_Score + 0.4 × Skill_Score
 
 ## 📂 File Structure & Outputs
 
-
-downloads/
-├── {job_title}/ # Separate folder per job
-│ ├── {applicant_name}{timestamp}.pdf
-│ ├── {applicant_name}{timestamp}attached.pdf
-│ └── ranking_results.json # Ranking results
-reports/
-└── ranking_results{timestamp}.xlsx # Final Excel output
-
+(docs/screenshots/Structure_en.png)
 
 ### Excel Output Includes:
 - **Ranking** based on final score
